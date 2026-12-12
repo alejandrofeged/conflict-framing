@@ -1,10 +1,10 @@
 <p align="center"><img src="assets/banner.svg" alt="Conflict Framing Elasticity: a three-layer diagnostic of media coverage and democratic erosion in 40 countries, 2017 to 2026" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-manuscript-0D3B66?style=flat-square" alt="status: manuscript">
-  <img src="https://img.shields.io/badge/data-GDELT%20via%20BigQuery-0D3B66?style=flat-square" alt="data: GDELT via BigQuery">
-  <img src="https://img.shields.io/badge/code-Python%20%C2%B7%20SQL-0D3B66?style=flat-square" alt="code: Python and SQL">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0D3B66?style=flat-square" alt="license: MIT"></a>
+  <img src="https://img.shields.io/badge/status-manuscript-000000?style=flat-square" alt="status: manuscript">
+  <img src="https://img.shields.io/badge/data-GDELT%20via%20BigQuery-000000?style=flat-square" alt="data: GDELT via BigQuery">
+  <img src="https://img.shields.io/badge/code-Python%20%C2%B7%20SQL-000000?style=flat-square" alt="code: Python and SQL">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-000000?style=flat-square" alt="license: MIT"></a>
 </p>
 
 How sharply does news tone follow the conflict or cooperation content of the events being reported? This repository measures that coupling, the conflict framing elasticity (β), in 40 countries from 872 million events in the GDELT Event Database. After correcting a measurement break inside GDELT itself, β rises worldwide from 2016 to 2026, and the countries where it rises fastest are hybrid regimes and flawed democracies, not authoritarian states.
@@ -117,3 +117,6 @@ Related work: Cárdenas-Sánchez, D., Sampayo, A. M., Rodríguez-Prieto, M., & F
 Code: MIT License. See [LICENSE](LICENSE). GDELT data are public through Google BigQuery. The EIU Democracy Index 2024 is published by the Economist Intelligence Unit under its own terms.
 
 Contact: Alejandro Feged-Rivadeneira, Tecnológico de Monterrey, `alejandrofeged@tec.mx`.
+
+<p><img src="https://raw.githubusercontent.com/alejandrofeged/alejandrofeged/main/assets/remolinos-banda.jpg" alt="" width="100%"></p>
+<p align="center">Part of <a href="https://github.com/alejandrofeged">github.com/alejandrofeged</a> · <a href="https://alejandrofeged.netlify.app/">alejandrofeged.netlify.app</a></p>
